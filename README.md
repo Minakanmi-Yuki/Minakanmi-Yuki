@@ -1,30 +1,28 @@
-# Jibao Yuan · Hana
+<p align="center">
+  <img src="./assets/hana.svg" width="860" alt="Hana · coding is life~" />
+</p>
 
-**Embodied AI · Vision-Language-Action Models · Robotic Manipulation**
+<p align="center">
+  <a href="https://hana0721.top/en/academic/"><img src="./assets/academic.svg" height="31" alt="Academic" /></a>
+  <a href="https://hana0721.top/"><img src="./assets/hana-blog.svg" height="31" alt="Hana Blog" /></a>
+  <a href="https://huggingface.co/jibaoyuan"><img src="./assets/hugging-face.svg" height="31" alt="Hugging Face" /></a>
+</p>
 
-[Academic](https://hana0721.top/en/academic/) · [Hana Blog](https://hana0721.top/) · [Hugging Face](https://huggingface.co/jibaoyuan)
+你好，我是 **菊花花**（Jibao Yuan）。我在国防科大读研，最近主要做机器人抓取和 VLA。平时也写点论文笔记，顺手记下复现时踩过的坑。
 
-I'm an M.Eng. student at the National University of Defense Technology (NUDT). I work on vision-language-action models and how geometric priors can help robots grasp and manipulate objects.
+<sub>M.Eng. student at NUDT · Robot grasping &amp; VLA</sub>
 
-## Selected Research
+## 🤖 最近在做
 
-### GraSLA
+**GraSLA** · 把 6-DoF 抓取候选接进轻量 VLA，作为预测动作时的几何先验。\
+[论文](https://arxiv.org/abs/2611.15659) · [项目页](https://minakanmi-yuki.github.io/GraSLA/) · [代码](https://github.com/Minakanmi-Yuki/GraSLA) · [模型](https://huggingface.co/jibaoyuan/GraSLA) · [数据集](https://huggingface.co/datasets/jibaoyuan/GraSLA-LIBERO)
 
-A lightweight spatial-language-action model that uses 6-DoF grasp hypotheses as geometric priors for closed-loop manipulation.
+**GraRe** · ![AAAI 2027 Accepted](./assets/aaai.svg)\
+给冻结的 6-DoF 抓取检测器做候选重排，结合候选属性、局部几何和物体上下文重新打分。\
+[论文](https://arxiv.org/abs/2608.00946) · [项目页](https://minakanmi-yuki.github.io/grare/) · [代码](https://github.com/Minakanmi-Yuki/grare) · [模型](https://huggingface.co/jibaoyuan/grare-graspnet) · [数据集](https://huggingface.co/datasets/jibaoyuan/grare-graspnet)
 
-[Paper](https://arxiv.org/abs/2611.15659) · [Project](https://minakanmi-yuki.github.io/GraSLA/) · [Code](https://github.com/Minakanmi-Yuki/GraSLA) · [Model](https://huggingface.co/jibaoyuan/GraSLA) · [Dataset](https://huggingface.co/datasets/jibaoyuan/GraSLA-LIBERO)
+## 🛠 平时用
 
-### GraRe
+![Python · PyTorch · ROS · Linux](./assets/toolkit.svg)
 
-**AAAI 2027 · Accepted**
-
-Reranks grasp candidates from frozen 6-DoF detectors using candidate attributes, local geometry, and object context.
-
-[Paper](https://arxiv.org/abs/2608.00946) · [Project](https://minakanmi-yuki.github.io/grare/) · [Code](https://github.com/Minakanmi-Yuki/grare) · [Model](https://huggingface.co/jibaoyuan/grare-graspnet) · [Dataset](https://huggingface.co/datasets/jibaoyuan/grare-graspnet)
-
-## Writing and Tools
-
-- [Hana Blog](https://hana0721.top/) — Research notes and practical write-ups on embodied AI and robotics.
-- [Embodied AI Paper Deep Dive](https://github.com/Minakanmi-Yuki/embodied-ai-paper-deep-dive-skill) — A Codex skill for studying robotics papers and producing technical notes.
-
-*coding is life~*
+[具身 AI 论文精读 Skill](https://github.com/Minakanmi-Yuki/embodied-ai-paper-deep-dive-skill) · 我用它梳理论文里的方法、实验和复现细节。
